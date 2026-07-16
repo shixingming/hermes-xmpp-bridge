@@ -1,0 +1,25 @@
+# Hermes XMPP Gateway 配置
+# 复制本文件到 hermes-xmpp.conf 并填入实际值
+
+[gateway]
+# XMPP 账号信息
+jid = user@domain
+password = your_password
+server_host = xmpp.example.com
+server_port = 5222
+
+# Hermes API Server
+api_base = http://127.0.0.1:8642
+api_key = your-hermes-api-key-here
+api_timeout = 300
+
+# 高级选项（使用默认值即可）
+long_task_sec = 8
+keepalive_interval = 90
+tcp_keepalive_idle = 60
+tcp_keepalive_intvl = 15
+tcp_keepalive_cnt = 3
+ipc_dir = /tmp/xmpp_gateway
+
+# 如果只想特定用户走 AI 回复，留空=所有用户
+auto_reply_user =

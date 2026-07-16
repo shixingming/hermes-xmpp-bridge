@@ -1,0 +1,15 @@
+[Unit]
+Description=Hermes XMPP Gateway — Bridge XMPP to Hermes API Server
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/home/user/.local/bin/hermes-xmpp-gateway
+Restart=always
+RestartSec=10
+KillMode=process
+Environment=PATH=/home/user/xmpp/bin:/usr/bin:/bin
+
+[Install]
+WantedBy=default.target
